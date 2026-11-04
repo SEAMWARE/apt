@@ -4,16 +4,16 @@ Hash: SHA512
 Origin: Seamware
 Label: coraine
 Codename: trixie
-Date: Wed, 28 Oct 2026 19:28:11 UTC
+Date: Wed, 04 Nov 2026 08:58:17 UTC
 Architectures: amd64 arm64
 Components: main testing
 Description: coraine NGSI-LD context broker - Debian 13
 MD5Sum:
- 66aa50f19d4375fd8e7389792ee44a00 2661 main/binary-amd64/Packages
- 2d725e07ba5668a5e4d1038d7fbd2084 1372 main/binary-amd64/Packages.gz
+ 75fc2edf61e10ba42217bdf678dc1e5f 2651 main/binary-amd64/Packages
+ a7861f5f0ad0a18dac5585131a1abdca 1371 main/binary-amd64/Packages.gz
  7e25a0fb2ee2f070814b4a0161f6a251 124 main/binary-amd64/Release
- f4b20efc3834755cbee25c93cde7172e 2661 main/binary-arm64/Packages
- 956280f9b003d68508e5bbd2a797890b 1371 main/binary-arm64/Packages.gz
+ 5f088f58f476a8920db99baa9c73cd06 2651 main/binary-arm64/Packages
+ 899ed59464150d6dfe7faaa926f747a6 1374 main/binary-arm64/Packages.gz
  25f82ebeac6d6b6eae87f80dd82f80e2 124 main/binary-arm64/Release
  33b88a8e9b86f2e391f706db9c07af3b 2600 testing/binary-amd64/Packages
  bff8a2907909895a13f5ff304085ce6f 1306 testing/binary-amd64/Packages.gz
@@ -22,11 +22,11 @@ MD5Sum:
  71786edd1be1b7d667d33bf728364196 1308 testing/binary-arm64/Packages.gz
  8303a06d268c2bda377692f83a72646d 127 testing/binary-arm64/Release
 SHA1:
- eafea7aa22405acd1edd4da20b32fab83de8fc62 2661 main/binary-amd64/Packages
- 3fda5ea217f1db233e1267ce2dbe691b1ab22a07 1372 main/binary-amd64/Packages.gz
+ c1d8b60458700b2ef9641082f08b9210977b8d41 2651 main/binary-amd64/Packages
+ 1a0ca078a7362abf3971cf59ed52681a45afcafc 1371 main/binary-amd64/Packages.gz
  5a1e58c07e99b48788bcbfc4228df1519022cfd8 124 main/binary-amd64/Release
- 32a19980ce5f573a779d1b1fe7f773accda8afa9 2661 main/binary-arm64/Packages
- 04712190a3152e4f48e8813a332034fdc286ce19 1371 main/binary-arm64/Packages.gz
+ 46e44ed12a8786146d71bfaa0c14f95b469dc9d2 2651 main/binary-arm64/Packages
+ 73850e780ad0cdead6417a4fe4dc1045c3df1e11 1374 main/binary-arm64/Packages.gz
  6160e661a2a988f2d3b4d25e22ad3bb5c4ad02c5 124 main/binary-arm64/Release
  c46e46eb7f0bb235c34e72f3e56d1d1725d8f3f8 2600 testing/binary-amd64/Packages
  4fd924c0792c7b7abbc72976ca9cdf8c91b98479 1306 testing/binary-amd64/Packages.gz
@@ -35,11 +35,11 @@ SHA1:
  d6f26c823228f788330d54f9e21eff925ce07c22 1308 testing/binary-arm64/Packages.gz
  822391de0172a534388781ef8db7f0e53555f561 127 testing/binary-arm64/Release
 SHA256:
- 23893b908c06735a19c4be5af574d7d12d619a73050b2cc61c0f0126e24178a3 2661 main/binary-amd64/Packages
- bc2077fba0725037a2d41201e3426ec14ac940994cb14d4fd981a6055e7f9182 1372 main/binary-amd64/Packages.gz
+ cbd6e2ebd08dbcde0d16e6197f98d2bdcb0d7abef532b68b45ba43b3523772a7 2651 main/binary-amd64/Packages
+ 6e603bc6234232e97a18d73896d12cfa2aadd606f75cc477b60ab7ed4c1fabb1 1371 main/binary-amd64/Packages.gz
  414fc88203cc9558c997f97487a50e8b9b4b920fc3394d5176322f56e1ffa0ee 124 main/binary-amd64/Release
- d5c5f7b20b87d3933292558129983cebcea4c813369738d90879dc71067ecdde 2661 main/binary-arm64/Packages
- fe5fb3371f73d89a0e5448039264cfe5786e9397e9b0ebe3371c7892a357362f 1371 main/binary-arm64/Packages.gz
+ 9ae9c81f4d5e3851f083ecfdd56c3840cbc5decb3eb4247ccc4c22e1c77758aa 2651 main/binary-arm64/Packages
+ 913eda1f0df6043f32ed44db0e28d86d8d7ce3f5fd3d0048cae5ca3bb45b9027 1374 main/binary-arm64/Packages.gz
  afde033a04ab9d15af6b62fc8e8416461d8b23293f101b2cfcf8c7e763d3c794 124 main/binary-arm64/Release
  b6ceff780142e2785d9b4c7b0e030dae72be1173ef61b6653761e6f61c44ba64 2600 testing/binary-amd64/Packages
  aa5f9c3b58d1481ce5a424b868e31a815c0243183124ff24ee3371a4195dcdaf 1306 testing/binary-amd64/Packages.gz
@@ -49,8 +49,8 @@ SHA256:
  bee43d5e81a6b5f073c79dc3fbf7ce0bc5898a188764b082c22aff14d8feb506 127 testing/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTLJ2IvMEB6daj00ZQUzeXe9fhU/gUCauJMywAKCRAUzeXe9fhU
-/mSbAP9XPIwJaNvvzoZJixouqGC+qAaaRANz7jrklwnzlCXYrwD/b8LhqrkTLP+V
-ejMe/sLQIUwJaOgEM6vbcyoNzv5I8A8=
-=t+6v
+iHUEARYKAB0WIQTLJ2IvMEB6daj00ZQUzeXe9fhU/gUCaurzqQAKCRAUzeXe9fhU
+/pvbAP9ET/SbnnjlPNywcVdqWQaibwQGzFCwide8Pz64GhuO2QD/X12oudrk8Dnn
+wF8vbLHxCuSCI5Q4rxEpuX9oIKwnHAY=
+=kBkV
 -----END PGP SIGNATURE-----

@@ -1,18 +1,18 @@
 Package: coraine
-Version: 0.6.1+debian13.1
+Version: 0.7.0+debian13
 Architecture: amd64
 Maintainer: Ken Zangelin <ken.zangelin@seamware.com>
-Installed-Size: 11128
+Installed-Size: 11308
 Depends: libc6 (>= 2.38), libgeos-c1t64 (>= 3.10.0), libmicrohttpd12t64 (>= 0.9.52), libmosquitto1 (>= 1.6), libpq5 (>= 8.3~rc1-1~), libsasl2-2 (>= 2.1.28+dfsg1), libssl3t64 (>= 3.0.0), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.0), adduser
 Recommends: ca-certificates
 Homepage: https://github.com/SEAMWARE/coraine
 Priority: optional
 Section: net
-Filename: pool/main/c/coraine/coraine_0.6.1+debian13.1_amd64.deb
-Size: 2762500
-SHA256: 659affb8e687224b7c86d924ae40270efc26f3ec28ed26c8150f5fc0a06adebd
-SHA1: be887da9e43507e987f12b1a262da07ae26d4812
-MD5sum: 549a888aebcd0039ee849a0b08169564
+Filename: pool/main/c/coraine/coraine_0.7.0+debian13_amd64.deb
+Size: 2802020
+SHA256: dab79104a926255b5a66ec9f2e0717f5008cf9aafcb9024db82905c01bafa1f8
+SHA1: 759310bc00c06fe2b08538fd0839ed8a0febd867
+MD5sum: faddb57bfe4ba1caab5f45cb1c5945ad
 Description: NGSI-LD context broker (ETSI GS CIM 009)
  coraine is an NGSI-LD context broker: one binary and the plugins it loads at
  startup. With its own store, corDB (in memory, and on disk with --dbDir), it
@@ -29,19 +29,19 @@ Description: NGSI-LD context broker (ETSI GS CIM 009)
  The MongoDB C driver v2 is bundled, privately, in /opt/seamware/lib.
 
 Package: coraine-dev
-Version: 0.6.1+debian13.1
+Version: 0.7.0+debian13
 Architecture: amd64
 Maintainer: Ken Zangelin <ken.zangelin@seamware.com>
-Installed-Size: 5620
-Depends: coraine (= 0.6.1+debian13.1), build-essential, cmake, pkgconf, python3, curl, wrk, xz-utils, libssl-dev, libgeos-dev, libmosquitto-dev, libpq-dev, libmicrohttpd-dev, libzstd-dev, libsasl2-dev, zlib1g-dev, patchelf
+Installed-Size: 5692
+Depends: coraine (= 0.7.0+debian13), build-essential, cmake, pkgconf, python3, curl, wrk, xz-utils, libssl-dev, libgeos-dev, libmosquitto-dev, libpq-dev, libmicrohttpd-dev, libzstd-dev, libsasl2-dev, zlib1g-dev, patchelf
 Homepage: https://github.com/SEAMWARE/coraine
 Priority: optional
 Section: devel
-Filename: pool/main/c/coraine-dev/coraine-dev_0.6.1+debian13.1_amd64.deb
-Size: 5092104
-SHA256: 167893559568f9218b13d56d40e2d419365a5246ac7308cd07a5b24cb809be70
-SHA1: 03974314acd3add21caffdf907eede2ed4f387c0
-MD5sum: 4e8e0db46c2cfa08029c79f49907cd4e
+Filename: pool/main/c/coraine-dev/coraine-dev_0.7.0+debian13_amd64.deb
+Size: 5151700
+SHA256: b89a44bab32188361521ff0cd629e95b26b3dbd7fdcffc324a703c6f4f87b115
+SHA1: 2565884bea5ce7fc8d2433a848a8ea4bada20215
+MD5sum: 393149a65b9ef1cebbcbb76b42bdb9a1
 Description: NGSI-LD context broker (ETSI GS CIM 009) - build your own
  The exact source of the coraine package of the same version - coraine and
  every Cor-Lib at the commits it was built from - in
