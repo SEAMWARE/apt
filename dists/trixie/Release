@@ -1,16 +1,16 @@
 Origin: Seamware
 Label: coraine
 Codename: trixie
-Date: Wed, 04 Nov 2026 08:58:17 UTC
+Date: Sat, 28 Nov 2026 15:53:07 UTC
 Architectures: amd64 arm64
 Components: main testing
 Description: coraine NGSI-LD context broker - Debian 13
 MD5Sum:
- 75fc2edf61e10ba42217bdf678dc1e5f 2651 main/binary-amd64/Packages
- a7861f5f0ad0a18dac5585131a1abdca 1371 main/binary-amd64/Packages.gz
+ b3464b0ea6985e0a334fec05c160f107 3640 main/binary-amd64/Packages
+ deb71d030d567d9df44e356f249a2bac 1720 main/binary-amd64/Packages.gz
  7e25a0fb2ee2f070814b4a0161f6a251 124 main/binary-amd64/Release
- 5f088f58f476a8920db99baa9c73cd06 2651 main/binary-arm64/Packages
- 899ed59464150d6dfe7faaa926f747a6 1374 main/binary-arm64/Packages.gz
+ 4f7741d2e0618a4698c503220bf640d4 3640 main/binary-arm64/Packages
+ d74ab625d03f9009794e8d8be21d5874 1726 main/binary-arm64/Packages.gz
  25f82ebeac6d6b6eae87f80dd82f80e2 124 main/binary-arm64/Release
  33b88a8e9b86f2e391f706db9c07af3b 2600 testing/binary-amd64/Packages
  bff8a2907909895a13f5ff304085ce6f 1306 testing/binary-amd64/Packages.gz
@@ -19,11 +19,11 @@ MD5Sum:
  71786edd1be1b7d667d33bf728364196 1308 testing/binary-arm64/Packages.gz
  8303a06d268c2bda377692f83a72646d 127 testing/binary-arm64/Release
 SHA1:
- c1d8b60458700b2ef9641082f08b9210977b8d41 2651 main/binary-amd64/Packages
- 1a0ca078a7362abf3971cf59ed52681a45afcafc 1371 main/binary-amd64/Packages.gz
+ 5c03b59e073f3c3c681d20821e4e6dbbf654e9b6 3640 main/binary-amd64/Packages
+ d49af6d63bc028db3a46dc822885513e76bff42e 1720 main/binary-amd64/Packages.gz
  5a1e58c07e99b48788bcbfc4228df1519022cfd8 124 main/binary-amd64/Release
- 46e44ed12a8786146d71bfaa0c14f95b469dc9d2 2651 main/binary-arm64/Packages
- 73850e780ad0cdead6417a4fe4dc1045c3df1e11 1374 main/binary-arm64/Packages.gz
+ 66e0d7868bb22657eee4784223b24c8167b50bb8 3640 main/binary-arm64/Packages
+ 89d04c6a693b386a9a450d24997f1eda950c9954 1726 main/binary-arm64/Packages.gz
  6160e661a2a988f2d3b4d25e22ad3bb5c4ad02c5 124 main/binary-arm64/Release
  c46e46eb7f0bb235c34e72f3e56d1d1725d8f3f8 2600 testing/binary-amd64/Packages
  4fd924c0792c7b7abbc72976ca9cdf8c91b98479 1306 testing/binary-amd64/Packages.gz
@@ -32,11 +32,11 @@ SHA1:
  d6f26c823228f788330d54f9e21eff925ce07c22 1308 testing/binary-arm64/Packages.gz
  822391de0172a534388781ef8db7f0e53555f561 127 testing/binary-arm64/Release
 SHA256:
- cbd6e2ebd08dbcde0d16e6197f98d2bdcb0d7abef532b68b45ba43b3523772a7 2651 main/binary-amd64/Packages
- 6e603bc6234232e97a18d73896d12cfa2aadd606f75cc477b60ab7ed4c1fabb1 1371 main/binary-amd64/Packages.gz
+ b9826dd5199c27059d10b60fae229b065d2055dcee2422c5fc7ac7c21b3e79b9 3640 main/binary-amd64/Packages
+ 27d38063179c1342fcc73c10fc251f9b4ada9633579093461521472dd7a92d01 1720 main/binary-amd64/Packages.gz
  414fc88203cc9558c997f97487a50e8b9b4b920fc3394d5176322f56e1ffa0ee 124 main/binary-amd64/Release
- 9ae9c81f4d5e3851f083ecfdd56c3840cbc5decb3eb4247ccc4c22e1c77758aa 2651 main/binary-arm64/Packages
- 913eda1f0df6043f32ed44db0e28d86d8d7ce3f5fd3d0048cae5ca3bb45b9027 1374 main/binary-arm64/Packages.gz
+ 08d498eaf92cd7272e186844ef2959daa0173083427bbee476b6240eed1464c7 3640 main/binary-arm64/Packages
+ 0f200e2b7cd258c7ef64ec631cfc928a44f1c70c4e7a3080926c0a41d5d32d0a 1726 main/binary-arm64/Packages.gz
  afde033a04ab9d15af6b62fc8e8416461d8b23293f101b2cfcf8c7e763d3c794 124 main/binary-arm64/Release
  b6ceff780142e2785d9b4c7b0e030dae72be1173ef61b6653761e6f61c44ba64 2600 testing/binary-amd64/Packages
  aa5f9c3b58d1481ce5a424b868e31a815c0243183124ff24ee3371a4195dcdaf 1306 testing/binary-amd64/Packages.gz
