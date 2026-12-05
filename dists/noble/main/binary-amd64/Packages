@@ -1,18 +1,18 @@
 Package: coraine
-Version: 0.9.0+ubuntu24.04
+Version: 0.9.1+ubuntu24.04
 Architecture: amd64
 Maintainer: Ken Zangelin <ken.zangelin@seamware.com>
-Installed-Size: 15020
-Depends: libc6 (>= 2.38), libgeos-c1t64 (>= 3.10.0), libmicrohttpd12t64 (>= 0.9.52), libmosquitto1 (>= 1.6), libpq5 (>= 8.3~rc1-1~), libsasl2-2 (>= 2.1.28+dfsg1), libssl3t64 (>= 3.0.0), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.6), adduser, coraine-cep (= 0.9.0+ubuntu24.04)
+Installed-Size: 15048
+Depends: libc6 (>= 2.38), libgeos-c1t64 (>= 3.10.0), libmicrohttpd12t64 (>= 0.9.52), libmosquitto1 (>= 1.6), libpq5 (>= 8.3~rc1-1~), libsasl2-2 (>= 2.1.28+dfsg1), libssl3t64 (>= 3.0.0), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.6), adduser, coraine-cep (= 0.9.1+ubuntu24.04)
 Recommends: ca-certificates
 Homepage: https://github.com/SEAMWARE/coraine
 Priority: optional
 Section: net
-Filename: pool/main/c/coraine/coraine_0.9.0+ubuntu24.04_amd64.deb
-Size: 3286548
-SHA256: 58e7ec9b7c269c21ef2163570082f82ec6b61ad559db2e2eef97280f40548b98
-SHA1: c489ae870c304a891e74054444224582c11d482d
-MD5sum: 4974f89be4a359f36fc53d144c796af5
+Filename: pool/main/c/coraine/coraine_0.9.1+ubuntu24.04_amd64.deb
+Size: 3293140
+SHA256: 7db1de54994234e9eca29a6eab7f122439ee31d16dbd0eb8bb3baeb9947efe2d
+SHA1: 9adec2efb793c77943caa326655c37fd205441aa
+MD5sum: c5b57963a93bfba62f51a8808869c37f
 Description: NGSI-LD context broker (ETSI GS CIM 009)
  coraine is an NGSI-LD context broker: one binary and the plugins it loads at
  startup. With its own store, corDB (in memory, and on disk with --dbDir), it
@@ -30,7 +30,7 @@ Description: NGSI-LD context broker (ETSI GS CIM 009)
  The MongoDB C driver v2 is bundled, privately, in /opt/seamware/lib.
 
 Package: coraine-cep
-Version: 0.9.0+ubuntu24.04
+Version: 0.9.1+ubuntu24.04
 Architecture: amd64
 Maintainer: Ken Zangelin <ken.zangelin@seamware.com>
 Installed-Size: 192
@@ -39,11 +39,11 @@ Enhances: coraine
 Homepage: https://github.com/SEAMWARE/corCep
 Priority: optional
 Section: net
-Filename: pool/main/c/coraine-cep/coraine-cep_0.9.0+ubuntu24.04_amd64.deb
-Size: 56604
-SHA256: b9f956361be752bc6d5d08949044d588c985c9feed80f8efb50d46c376a65551
-SHA1: e4678675eba847f728d49f4195ddbba01e356186
-MD5sum: 8000759cf6244e45406c9c020e8b39f1
+Filename: pool/main/c/coraine-cep/coraine-cep_0.9.1+ubuntu24.04_amd64.deb
+Size: 56540
+SHA256: 58234b1aab2926f562b00ee5de372a5b502810944504c498668680d886a31495
+SHA1: 2246271fea949ed1a14614b2244738bfdc297b61
+MD5sum: ed05ae4ed4b1b62f8a79ecc306937ddf
 Description: NGSI-LD context broker (ETSI GS CIM 009) - complex event processing
  corCep's rules engine inside coraine, as the bridge plugin cep.so
  (coraine --bridges cep): rules kept as NGSI-LD entities, patterns over the
@@ -52,19 +52,19 @@ Description: NGSI-LD context broker (ETSI GS CIM 009) - complex event processing
  package of the same version, and only for it.
 
 Package: coraine-dev
-Version: 0.9.0+ubuntu24.04
+Version: 0.9.1+ubuntu24.04
 Architecture: amd64
 Maintainer: Ken Zangelin <ken.zangelin@seamware.com>
 Installed-Size: 6472
-Depends: coraine (= 0.9.0+ubuntu24.04), build-essential, cmake, pkgconf, python3, curl, wrk, xz-utils, libssl-dev, libgeos-dev, libmosquitto-dev, libpq-dev, libmicrohttpd-dev, libzstd-dev, libsasl2-dev, zlib1g-dev, patchelf
+Depends: coraine (= 0.9.1+ubuntu24.04), build-essential, cmake, pkgconf, python3, curl, wrk, xz-utils, libssl-dev, libgeos-dev, libmosquitto-dev, libpq-dev, libmicrohttpd-dev, libzstd-dev, libsasl2-dev, zlib1g-dev, patchelf
 Homepage: https://github.com/SEAMWARE/coraine
 Priority: optional
 Section: devel
-Filename: pool/main/c/coraine-dev/coraine-dev_0.9.0+ubuntu24.04_amd64.deb
-Size: 5945944
-SHA256: 54a9e4244e8bf5582d3d7b6a5b0a5cf9a77775fcfaa58fbf642a8ffa69116eb1
-SHA1: ba0071ef1603464cb73fadc619d0df757e2b592f
-MD5sum: cddd8d59d4b6cc27e077fda882098585
+Filename: pool/main/c/coraine-dev/coraine-dev_0.9.1+ubuntu24.04_amd64.deb
+Size: 5945964
+SHA256: 595ab41f8c66b02bf5c5bbfc5576ab2c2689377d666fe31b0a2c2359cc3fbc62
+SHA1: a17fb11c3d1f10dbf415dbf3d84126be68f5e17a
+MD5sum: df73bf4e3dd06bf2b7891aab7d58a22d
 Description: NGSI-LD context broker (ETSI GS CIM 009) - build your own
  The exact source of the coraine package of the same version - coraine and
  every Cor-Lib at the commits it was built from - in
