@@ -4,16 +4,16 @@ Hash: SHA512
 Origin: Seamware
 Label: coraine
 Codename: noble
-Date: Sat, 28 Nov 2026 15:53:07 UTC
+Date: Sat, 05 Dec 2026 12:59:00 UTC
 Architectures: amd64 arm64
 Components: main testing
 Description: coraine NGSI-LD context broker - Ubuntu 24.04 LTS
 MD5Sum:
- bcfd9dedd86e357624fd561e09604dd9 3664 main/binary-amd64/Packages
- 735f02a5439bb76f6e52ea5e18a52076 1726 main/binary-amd64/Packages.gz
+ 6c9e70cf0030d9365c3014f16ecc7a03 3664 main/binary-amd64/Packages
+ 341bf5a90d9516dd25a9dda7301e3a33 1729 main/binary-amd64/Packages.gz
  1f11fb863af8ff70e89309fd499c1ff1 131 main/binary-amd64/Release
- 18ffcf8d17e341aaa8f8d498b54c9e76 3664 main/binary-arm64/Packages
- 2f0a0ccc2d4c749c39cb43e3c0cf8051 1723 main/binary-arm64/Packages.gz
+ 0910d984a4a568cccf6bd93b31efb9fa 3664 main/binary-arm64/Packages
+ af86d1296e00ca4932b95c926a1a6bd1 1730 main/binary-arm64/Packages.gz
  68383ae617e06f9aa2c522bc276834d4 131 main/binary-arm64/Release
  b25507885d3bac068bf3773eebbc6052 2615 testing/binary-amd64/Packages
  a053ef814c976e6c791e82457c312f9d 1306 testing/binary-amd64/Packages.gz
@@ -22,11 +22,11 @@ MD5Sum:
  38a2013ae72bf05895125a7dded47077 1304 testing/binary-arm64/Packages.gz
  d0c4ea21008d397ab85b36da97f5a9c7 134 testing/binary-arm64/Release
 SHA1:
- b39e50f26683ac8e4f559297836f63c260eef5eb 3664 main/binary-amd64/Packages
- 60a951dde1756f50a2a0e3ac62d0a3584cc98b32 1726 main/binary-amd64/Packages.gz
+ b3bc4fed85fa8cae5cc45cc6272554cc10fed637 3664 main/binary-amd64/Packages
+ 805b53499ee0c07e2409ebbb3ab49c1355a8ef26 1729 main/binary-amd64/Packages.gz
  d06b46fe43bc0ec9f4e16ef2d6fd4b4f27f150cd 131 main/binary-amd64/Release
- fbdaf383c9a17b2c54f1e42c5f2201689ca3530b 3664 main/binary-arm64/Packages
- 58e477bd29b5a9405f586a35f85bb0050d8a0278 1723 main/binary-arm64/Packages.gz
+ 0d08c047b54e7b59c7c3c3304038ebf521f04407 3664 main/binary-arm64/Packages
+ 074dbeb3522f719968c725df7dd5995ae54f88c5 1730 main/binary-arm64/Packages.gz
  9071032f2352ee295c445931e8acdf4ffe7bf642 131 main/binary-arm64/Release
  2076b35b2f4a93391e7e8330ae0cd0bc9eb81635 2615 testing/binary-amd64/Packages
  78f84747a517c0a8f92e77397325a66380632f20 1306 testing/binary-amd64/Packages.gz
@@ -35,11 +35,11 @@ SHA1:
  0753671b56e6b05da7d34a5eae3aae4b0fda9b11 1304 testing/binary-arm64/Packages.gz
  62283486887a3e23278d9538a6de72f14d217ef5 134 testing/binary-arm64/Release
 SHA256:
- 87d3abb286c61c431f9c79e6e0d7f77386d669e1481b2d62b5a21834482a614c 3664 main/binary-amd64/Packages
- ef6b86d9ea551dabd49010c52fd6d59859fafeb12e5a0332052f57d5d97d0bb7 1726 main/binary-amd64/Packages.gz
+ 7d40fb3733bc11d487198983823b9f9dd7f72a1f34ca83f50f6dc7e75330bbf7 3664 main/binary-amd64/Packages
+ cba577be1b707b473e4bd32090aaee4a1f6547069d3be915cce7f67fb5ae79db 1729 main/binary-amd64/Packages.gz
  5c0b93491d54f9128d3fd544430806bbae60fb3cf0eca1f48c4e10fd4bdc2f23 131 main/binary-amd64/Release
- 84c8bf003cef9023367e2e5e52f4aac5a48c5efa4f88cee0a8a784dd86e612de 3664 main/binary-arm64/Packages
- 600c40bc6949121799e5f03cb737c91ba42de0accc2d8bfa63089947dfea9e53 1723 main/binary-arm64/Packages.gz
+ 86f93f96f9345eb7593f2db9a0a61f4b49033f8970f8001f60e4b49bdbc3a1d7 3664 main/binary-arm64/Packages
+ 6a9e5f96685b0ce973872ef82fe762a4d6ee454007d11fa4f2f45331b07f8dc3 1730 main/binary-arm64/Packages.gz
  0aff2979b70cc9b7e78825eb6b6f4cf7a06e69db6939d94783619e69f9d4264c 131 main/binary-arm64/Release
  ad69875042d682f4ebc557b31af38dc2345748eebfd38d5165bbae3fcfd0e9a2 2615 testing/binary-amd64/Packages
  063c3555735264edfb6ac417054d28fd556e55adfc78529375f5ba118423a24e 1306 testing/binary-amd64/Packages.gz
@@ -49,8 +49,8 @@ SHA256:
  6c9a1214147a2a0bbf45f506fc935d0b059fbaa0e7bb1526b4e4b6580f696190 134 testing/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTLJ2IvMEB6daj00ZQUzeXe9fhU/gUCawr44wAKCRAUzeXe9fhU
-/q0HAQDxKxbTcK3yxAQuf0U5uGgolqd1Zy1ATtaGyKC5Djk6vwEA+ln9Gk/rB3kx
-2Ig3WpK5j48t3u5cjC56yfbPtO1c2Ac=
-=haz/
+iHUEARYKAB0WIQTLJ2IvMEB6daj00ZQUzeXe9fhU/gUCaxQKlAAKCRAUzeXe9fhU
+/j7BAQDndlivog3FdP+tt20DfJBZ4sUReu+eOhD2XOOWV3rzqAD9GKi9fX7LJY4l
+mUIN/3bnL4G5QYKnpJE/Zb1EkVFnqwE=
+=7TKK
 -----END PGP SIGNATURE-----
